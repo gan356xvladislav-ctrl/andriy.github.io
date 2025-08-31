@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Привітання для Андрія — від Владислава</title>
+<style>
+  :root{
+    --bg1: #ffecd2;
+    --bg2: #fcb69f;
+    --card: #ffffff;
+    --accent: #ff6b6b;
+    --dark: #0f172a;
+    --muted: #6b7280;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: radial-gradient(800px 400px at 10% 10%, rgba(255,235,179,0.6), transparent),
+                linear-gradient(135deg,var(--bg1),var(--bg2));
+    color:var(--dark);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    padding:24px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+  }
+  .wrap{
+    width:100%;
+    max-width:960px;
+  }
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,0.9),#ffffff);
+    border-radius:18px;
+    padding:20px;
+    box-shadow:0 20px 40px rgba(10,10,20,0.12);
+    display:flex;
+    gap:18px;
+    align-items:center;
+  }
+  .left{
+    flex:1;
+    padding:10px 6px;
+  }
+  .title{
+    font-size:28px;
+    font-weight:800;
+    margin:6px 0;
+    color:var(--dark);
+  }
+  .subtitle{ color:var(--muted); margin-bottom:12px }
+  .gifts{
+    display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;
+  }
+  .gift{
+    width:72px; height:72px; border-radius:12px; background:linear-gradient(180deg,#fff6ea,#fff0e0);
+    display:grid; place-items:center; box-shadow:0 6px 18px rgba(0,0,0,0.06); border:1px solid rgba(0,0,0,0.03);
+  }
+  .gift svg{ width:46px; height:46px; }
+  .right{
+    width:380px; flex-shrink:0; display:flex; flex-direction:column; gap:12px; align-items:center;
+  }
+  .cert-preview{
+    width:100%; background:linear-gradient(180deg,#fff 0%, #fff 60%); border-radius:12px; padding:12px; border:1px solid rgba(0,0,0,0.05);
+    text-align:center;
+  }
+  .cert-title{ font-weight:800; font-size:16px; margin-bottom:6px }
+  .cert-body{ font-size:14px; color:var(--dark); line-height:1.4 }
+  .btn{
+    display:inline-flex; gap:10px; align-items:center; justify-content:center;
+    padding:12px 16px; border-radius:12px; background:linear-gradient(90deg,#ff6b6b,#ff9a9e);
+    color:white; font-weight:700; border:none; cursor:pointer; box-shadow:0 10px 30px rgba(255,105,135,0.18);
+    width:100%;
+  }
+  .small{ font-size:12px; color:var(--muted); text-align:center; margin-top:8px }
+  footer{ text-align:center; margin-top:12px; color:var(--muted); font-size:13px }
+  /* certificate full-screen for printing */
+  .full-cert{
+    display:none;
+    padding:28px;
+    background:white;
+    color:#111827;
+    min-height:100vh;
+  }
+  .cert-paper{
+    max-width:760px; margin:0 auto; border:2px solid #f3f4f6; padding:28px; border-radius:10px;
+  }
+  .cert-h1{ font-size:24px; font-weight:800; text-align:center; margin-bottom:6px }
+  .cert-text{ font-size:18px; text-align:center; margin:18px 0; color:#334155 }
+  .sig{ display:flex; justify-content:space-between; margin-top:36px; }
+  .sig div{ text-align:center; width:45%; }
+  @media print{
+    body>*:not(.full-cert){ display:none !important }
+    .full-cert{ display:block }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="main" aria-labelledby="title">
+      <div class="left">
+        <div id="title" class="title">З Днем народження, Андрію! 🎉</div>
+        <div class="subtitle">Вітання від Владислава Янковського</div>
+        <div style="font-size:15px; line-height:1.5; color:#111827">
+          Тато, дякую, що ти — ти. Бажаю здоров'я, сил і радості щодня. Цей сертифікат — обіцянка від мене: будь-яка послуга, коли ти захочеш.
+        </div>
+        <div class="gifts" aria-hidden="true">
+          <div class="gift" title="Подарунок 1">
+            <!-- present SVG -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="7" width="20" height="13" rx="2" fill="#ffecb3"/><path d="M12 7v13" stroke="#ff6b6b" stroke-width="1.4"/><path d="M12 3c1.4 0 2.5 1.1 2.5 2.5S13.4 8 12 8 9.5 6.9 9.5 5.5 10.6 3 12 3z" fill="#ff9a9e"/></svg>
+          </div>
+          <div class="gift" title="Подарунок 2">
+            <!-- cake SVG -->
+            <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="9" width="18" height="10" rx="2" fill="#fff4f0"/><path d="M7 9v-1a3 3 0 0 1 6 0v1" stroke="#ff6b6b" stroke-width="1.2"/></svg>
+          </div>
+          <div class="gift" title="Подарунок 3">
+            <!-- heart -->
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.6-9-7.2C1.6 11.6 4 6 8 6c2 0 3.2 1.4 4 2.4C13.8 7.4 15 6 17 6c4 0 6.4 5.6 5 7.8-2 2.6-9 7.2-9 7.2z" fill="#ffd1dc"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="right" role="region" aria-label="Сертифікат">
+        <div class="cert-preview" id="preview">
+          <div class="cert-title">ПОДАРУНКОВИЙ СЕРТИФІКАТ</div>
+          <div class="cert-body"><strong>Андрій Янковський</strong><br>отримує від <strong>Владислава Янковського</strong> будь-яку послугу на вибір.</div>
+          <div style="margin-top:10px; font-size:12px; color:var(--muted)">Дата: 01.09.2025</div>
+        </div>
+
+        <button class="btn" id="actBtn" aria-label="Завантажити або роздрукувати сертифікат">Завантажити / Роздрукувати сертифікат</button>
+        <div class="small">Після натискання відкриється вікно друку — можна роздрукувати або зберегти як PDF.</div>
+      </div>
+    </div>
+
+    <footer>Готово для підв'язки до NFC-тега — збережи URL на тег.</footer>
+  </div>
+
+  <!-- hidden full certificate for printing and PDF generation -->
+  <div class="full-cert" id="fullCert" role="region" aria-label="Паперовий сертифікат">
+    <div class="cert-paper">
+      <div class="cert-h1">ПОДАРУНКОВИЙ СЕРТИФІКАТ</div>
+      <div class="cert-text">Цей сертифікат підтверджує, що <strong>Андрій Янковський</strong> отримує від <strong>Владислава Янковського</strong> будь-яку послугу на вимогу.</div>
+      <div style="text-align:center; margin-top:6px; color:#64748b">Дата: 01 вересня 2025</div>
+      <div class="sig">
+        <div><div style="height:50px"></div><div style="border-top:1px solid #e2e8f0; margin-top:6px; font-size:13px; color:#475569">Підпис дарувальника</div></div>
+        <div><div style="height:50px"></div><div style="border-top:1px solid #e2e8f0; margin-top:6px; font-size:13px; color:#475569">Підпис отримувача</div></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+document.getElementById('actBtn').addEventListener('click', function(){
+  // open print dialog for the certificate (print media will show .full-cert)
+  window.print();
+  // also create a downloadable PNG of the certificate (optional) - small fallback
+  try {
+    // render the certificate area to canvas using HTML2Canvas if available; if not, just do nothing
+    if(window.html2canvasLoaded){
+      // already loaded
+    } else {
+      // attempt to fetch html2canvas from CDN (only if allowed)
+      var s = document.createElement('script');
+      s.src = 'https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js';
+      s.onload = function(){ window.html2canvasLoaded=true; makePNG(); };
+      document.body.appendChild(s);
+    }
+  } catch(e){ console.log(e); }
+});
+
+function makePNG(){
+  var el = document.getElementById('fullCert');
+  html2canvas(el, {scale:2, backgroundColor:'#ffffff'}).then(function(canvas){
+    canvas.toBlob(function(blob){
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url; a.download = 'certificate_andriy_vladislav.png';
+      document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    }, 'image/png');
+  }).catch(console.error);
+}
+</script>
+</body>
+</html>
